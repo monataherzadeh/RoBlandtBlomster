@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Playfair";
+  src: url("fonts/Playfair-VariableFont_opsz\,wdth\,wght.ttf")
+    format("woff2-variations");
+  font-weight: 200 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-VariableFont_wght.ttf") format("woff2-variations");
+  font-weight: 200 700;
+  font-style: normal;
+}
